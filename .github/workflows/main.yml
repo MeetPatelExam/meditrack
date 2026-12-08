@@ -17,10 +17,10 @@ jobs:
       - name: List all Files
         run: ls -la
 
-      - name: Reuired Files
+      - name: Required Files
         run: |
-          test -f README.md || { echo "README.md not founde", exit 1; }
-          test -f app.py || { echo "app.py not found", exit 1; }
+          test -f README.md || { echo "README.md not found"; exit 1; }
+          test -f app.py || { echo "app.py not found"; exit 1; }
 
       - name: Build message
         run: echo "Build pa"
